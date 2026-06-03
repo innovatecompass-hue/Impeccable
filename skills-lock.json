@@ -6,6 +6,12 @@
       "sourceType": "github",
       "skillPath": "skill/SKILL.md",
       "computedHash": "34e59a34b9705187e87039faa5d9585aebe0056ef657f761b905afef276a3362"
+    },
+    "watch": {
+      "source": "bradautomates/claude-video",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "b1a3150007df622e26f3d1b02557c424c1957740c3b2a9a9c5b05ba5889c472d"
     }
   }
 }
